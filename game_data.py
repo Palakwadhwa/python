@@ -1,0 +1,22 @@
+data = [
+    {"name": "Instagram", "followers": 600, "description": "Social media platform", "country": "USA"},
+    {"name": "Cristiano Ronaldo", "followers": 630, "description": "Footballer", "country": "Portugal"},
+    {"name": "Lionel Messi", "followers": 520, "description": "Footballer", "country": "Argentina"},
+    {"name": "Kylie Jenner", "followers": 420, "description": "Reality TV star", "country": "USA"},
+    {"name": "Dwayne Johnson", "followers": 390, "description": "Actor and wrestler", "country": "USA"},
+    {"name": "Selena Gomez", "followers": 430, "description": "Singer and actress", "country": "USA"},
+    {"name": "YouTube", "followers": 800, "description": "Video platform", "country": "Global"},
+    {"name": "TikTok", "followers": 700, "description": "Short video platform", "country": "China"},
+    {"name": "Facebook", "followers": 550, "description": "Social network", "country": "USA"},
+    {"name": "Ariana Grande", "followers": 380, "description": "Singer and actress", "country": "USA"},
+    {"name": "Taylor Swift", "followers": 400, "description": "Singer-songwriter", "country": "USA"},
+    {"name": "Virat Kohli", "followers": 320, "description": "Cricketer", "country": "India"},
+    {"name": "Kim Kardashian", "followers": 360, "description": "Reality TV star", "country": "USA"},
+    {"name": "Beyoncé", "followers": 310, "description": "Singer", "country": "USA"},
+    {"name": "National Geographic", "followers": 280, "description": "Magazine and TV", "country": "USA"},
+    {"name": "Neymar Jr", "followers": 310, "description": "Footballer", "country": "Brazil"},
+    {"name": "Zendaya", "followers": 190, "description": "Actress", "country": "USA"},
+    {"name": "Justin Bieber", "followers": 290, "description": "Singer", "country": "Canada"},
+    {"name": "NASA", "followers": 180, "description": "Space agency", "country": "USA"},
+    {"name": "Shakira", "followers": 200, "description": "Singer", "country": "Colombia"}
+]
